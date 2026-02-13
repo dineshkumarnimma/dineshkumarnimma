@@ -25,7 +25,7 @@ alt="Analytics GIF" />
 </ul>
 
 <p>
-📫 <b>Official Contact:</b> <a href="mailto:nimmadineshkumar@gmail.com">nimmadineshkumar@gmail.com</a>
+📫 <b>Official Contact:</b> <a href="mailto:dinesh@wearefoodsquad.com">dinesh@wearefoodsquad.com</a>
 </p>
 
 <hr/>
